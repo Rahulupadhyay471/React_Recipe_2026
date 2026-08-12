@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@keyframes recipe-scroll {
+  0% {
+    transform: translateX(0);
+  }
+
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.recipe-scroll {
+  animation: recipe-scroll 60s linear infinite;
+}
+
+.recipe-scroll:hover {
+  animation-play-state: paused;
+}
+
+
+body{
+  background-color: black;
+  color: white;
+}
